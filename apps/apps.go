@@ -3,11 +3,12 @@ package apps
 import (
 	"errors"
 	"fmt"
+	"time"
+
 	"github.com/awesome-gocui/gocui"
 	"github.com/metskem/MiniTopPlugin/common"
 	"github.com/metskem/MiniTopPlugin/conf"
 	"github.com/metskem/MiniTopPlugin/util"
-	"time"
 )
 
 type AppOrInstanceMetric struct {

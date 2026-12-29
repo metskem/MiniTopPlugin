@@ -1,13 +1,14 @@
 package main
 
 import (
-	"code.cloudfoundry.org/cli/cf/i18n"
-	"code.cloudfoundry.org/cli/cf/terminal"
-	"code.cloudfoundry.org/cli/plugin"
-	"code.cloudfoundry.org/cli/util/configv3"
 	"fmt"
-	"github.com/metskem/MiniTopPlugin/version"
 	"os"
+
+	"code.cloudfoundry.org/cli/v8/cf/i18n"
+	"code.cloudfoundry.org/cli/v8/cf/terminal"
+	"code.cloudfoundry.org/cli/v8/plugin"
+	"code.cloudfoundry.org/cli/v8/util/configv3"
+	"github.com/metskem/MiniTopPlugin/version"
 )
 
 type MTPlugin struct{}

@@ -1,13 +1,20 @@
 package main
 
 import (
-	"code.cloudfoundry.org/cli/plugin"
-	"code.cloudfoundry.org/go-loggregator/v10"
-	"code.cloudfoundry.org/go-loggregator/v10/rpc/loggregator_v2"
 	"context"
 	"crypto/tls"
 	"errors"
 	"fmt"
+	"net/http"
+	"net/url"
+	"os"
+	"strconv"
+	"strings"
+	"time"
+
+	"code.cloudfoundry.org/cli/v8/plugin"
+	"code.cloudfoundry.org/go-loggregator/v10"
+	"code.cloudfoundry.org/go-loggregator/v10/rpc/loggregator_v2"
 	"github.com/awesome-gocui/gocui"
 	"github.com/integrii/flaggy"
 	"github.com/metskem/MiniTopPlugin/apps"
@@ -17,12 +24,6 @@ import (
 	"github.com/metskem/MiniTopPlugin/routes"
 	"github.com/metskem/MiniTopPlugin/util"
 	"github.com/metskem/MiniTopPlugin/vms"
-	"net/http"
-	"net/url"
-	"os"
-	"strconv"
-	"strings"
-	"time"
 )
 
 var (

@@ -3,12 +3,13 @@ package common
 import (
 	"errors"
 	"fmt"
-	"github.com/awesome-gocui/gocui"
-	"github.com/metskem/MiniTopPlugin/conf"
-	"github.com/metskem/MiniTopPlugin/util"
 	"sort"
 	"sync"
 	"time"
+
+	"github.com/awesome-gocui/gocui"
+	"github.com/metskem/MiniTopPlugin/conf"
+	"github.com/metskem/MiniTopPlugin/util"
 )
 
 const (

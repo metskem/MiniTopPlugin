@@ -2,10 +2,11 @@ package util
 
 import (
 	"fmt"
-	"github.com/golang-jwt/jwt/v5"
-	"github.com/metskem/MiniTopPlugin/conf"
 	"os"
 	"time"
+
+	"github.com/golang-jwt/jwt/v5"
+	"github.com/metskem/MiniTopPlugin/conf"
 )
 
 var logFile *os.File

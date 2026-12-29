@@ -1,8 +1,9 @@
 package conf
 
 import (
-	"code.cloudfoundry.org/cli/plugin"
 	"fmt"
+
+	"code.cloudfoundry.org/cli/v8/plugin"
 )
 
 const NodeExporterScrapeIntervalSeconds = 20
